@@ -1,0 +1,7 @@
+# The program with no disk beside it: it downloads the disk from the NBN server, at real speed.
+put $HQ_GAME/build/$HQ_BUILD/HeroQuest.nex /hq/HeroQuest.nex
+autostart .cd "/hq"
+autostart .nexload HeroQuest.nex
+live cdn.nextbestnetwork.com
+seconds 150
+timeout 220

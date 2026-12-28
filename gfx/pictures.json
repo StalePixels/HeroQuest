@@ -1,0 +1,1961 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 50,
+   "first": "0x6400",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 15232,
+     "length": 4480
+    },
+    {
+     "file": 1,
+     "offset": 19968,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 24832,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 29696,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 34560,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 39424,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 44288,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 49152,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 54016,
+     "length": 3198
+    }
+   ]
+  },
+  {
+   "name": "shop",
+   "page": 56,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 109184,
+     "length": 2944
+    },
+    {
+     "file": 1,
+     "offset": 112384,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 117248,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 122112,
+     "length": 4222
+    }
+   ]
+  },
+  {
+   "name": "music",
+   "page": 58,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 90752,
+     "length": 1920
+    },
+    {
+     "file": 1,
+     "offset": 92928,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 97792,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 102656,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 107520,
+     "length": 638
+    }
+   ]
+  },
+  {
+   "name": "pics",
+   "page": 60,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 127616,
+     "length": 3392
+    }
+   ]
+  },
+  {
+   "name": "lev1",
+   "page": 61,
+   "first": "0xD000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 58240,
+     "length": 384
+    },
+    {
+     "file": 1,
+     "offset": 58880,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 63744,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 68608,
+     "length": 2686
+    }
+   ]
+  },
+  {
+   "name": "lev8",
+   "page": 63,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 72320,
+     "length": 896
+    },
+    {
+     "file": 1,
+     "offset": 73472,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 78336,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 83200,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 88064,
+     "length": 1662
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "figures",
+   "region": "game",
+   "page": 65,
+   "pages": 8,
+   "pictures": [
+    "figures",
+    "pointer"
+   ]
+  },
+  {
+   "name": "room",
+   "region": "game",
+   "page": 73,
+   "pages": 3,
+   "pictures": [
+    "walls",
+    "things",
+    "floor"
+   ]
+  },
+  {
+   "name": "plan",
+   "region": "game",
+   "page": 91,
+   "pages": 1,
+   "pictures": [
+    "plan"
+   ]
+  },
+  {
+   "name": "furniture",
+   "region": "shop",
+   "page": 76,
+   "pages": 5,
+   "pictures": [
+    "furniture"
+   ]
+  },
+  {
+   "name": "pieces",
+   "region": "shop",
+   "page": 92,
+   "pages": 1,
+   "pictures": [
+    "pieces"
+   ]
+  },
+  {
+   "name": "frame",
+   "region": "shop",
+   "page": 50,
+   "pages": 6,
+   "pictures": [
+    "frame"
+   ]
+  },
+  {
+   "name": "scenes",
+   "region": "music",
+   "page": 81,
+   "pages": 6,
+   "pictures": [
+    "scene"
+   ]
+  },
+  {
+   "name": "scenes8",
+   "region": "lev8",
+   "page": 87,
+   "pages": 2,
+   "pictures": [
+    "scene8"
+   ]
+  },
+  {
+   "name": "scenes7",
+   "region": "pics",
+   "page": 89,
+   "pages": 2,
+   "pictures": [
+    "scene7"
+   ]
+  },
+  {
+   "name": "quests1",
+   "region": "lev1",
+   "page": 61,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "quests8",
+   "region": "lev8",
+   "page": 63,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [
+  {
+   "name": "common",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "room",
+   "first": 128,
+   "count": 64
+  }
+ ],
+ "pictures": [
+  {
+   "id": "plan/tiles",
+   "region": "game",
+   "address": "0xB24B",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "common"
+   ],
+   "count": 32
+  },
+  {
+   "id": "pointer/arrow",
+   "region": "game",
+   "address": "0xC553",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 8,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "walls/wall_left",
+   "region": "game",
+   "address": "0xC5BF",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/wall_right",
+   "region": "game",
+   "address": "0xC655",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/door_left_shut",
+   "region": "game",
+   "address": "0xC6EB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/door_left_open",
+   "region": "game",
+   "address": "0xC781",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/door_right_shut",
+   "region": "game",
+   "address": "0xC817",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/door_right_open",
+   "region": "game",
+   "address": "0xC8AD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/arch_right_shut",
+   "region": "game",
+   "address": "0xC943",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/arch_right_open",
+   "region": "game",
+   "address": "0xC9D9",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/arch_left_shut",
+   "region": "game",
+   "address": "0xCA6F",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "walls/arch_left_open",
+   "region": "game",
+   "address": "0xCB05",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 50,
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "figures/frame00",
+   "region": "game",
+   "address": "0xE089",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame01",
+   "region": "game",
+   "address": "0xE0E9",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame02",
+   "region": "game",
+   "address": "0xE15B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame03",
+   "region": "game",
+   "address": "0xE1D3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame04",
+   "region": "game",
+   "address": "0xE24B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame05",
+   "region": "game",
+   "address": "0xE2C3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame06",
+   "region": "game",
+   "address": "0xE33B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame07",
+   "region": "game",
+   "address": "0xE3B3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame16",
+   "region": "game",
+   "address": "0xCB9B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame17",
+   "region": "game",
+   "address": "0xCC13",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame18",
+   "region": "game",
+   "address": "0xCC8B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame19",
+   "region": "game",
+   "address": "0xCD03",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame20",
+   "region": "game",
+   "address": "0xCD7B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame21",
+   "region": "game",
+   "address": "0xCDF3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame22",
+   "region": "game",
+   "address": "0xCE6B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame23",
+   "region": "game",
+   "address": "0xCEE3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame24",
+   "region": "game",
+   "address": "0xCF5B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame25",
+   "region": "game",
+   "address": "0xCFD3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame26",
+   "region": "game",
+   "address": "0xD04B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame27",
+   "region": "game",
+   "address": "0xD0C3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame28",
+   "region": "game",
+   "address": "0xD13B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame29",
+   "region": "game",
+   "address": "0xD19B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame30",
+   "region": "game",
+   "address": "0xD1FB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame31",
+   "region": "game",
+   "address": "0xD25B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame32",
+   "region": "game",
+   "address": "0xD2BB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame33",
+   "region": "game",
+   "address": "0xD31B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame34",
+   "region": "game",
+   "address": "0xD37B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame35",
+   "region": "game",
+   "address": "0xD3DB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame36",
+   "region": "game",
+   "address": "0xD43B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame37",
+   "region": "game",
+   "address": "0xD49B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame38",
+   "region": "game",
+   "address": "0xD4FB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame39",
+   "region": "game",
+   "address": "0xD55B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame40",
+   "region": "game",
+   "address": "0xD5BB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame41",
+   "region": "game",
+   "address": "0xD630",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame42",
+   "region": "game",
+   "address": "0xD6A5",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame43",
+   "region": "game",
+   "address": "0xD71A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame44",
+   "region": "game",
+   "address": "0xD78F",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame45",
+   "region": "game",
+   "address": "0xD804",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame46",
+   "region": "game",
+   "address": "0xD879",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame47",
+   "region": "game",
+   "address": "0xD8EB",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame48",
+   "region": "game",
+   "address": "0xD95D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame49",
+   "region": "game",
+   "address": "0xD9CF",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame50",
+   "region": "game",
+   "address": "0xDA41",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame51",
+   "region": "game",
+   "address": "0xDAB3",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame52",
+   "region": "game",
+   "address": "0xDB25",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame53",
+   "region": "game",
+   "address": "0xDB9A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame54",
+   "region": "game",
+   "address": "0xDC0F",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame55",
+   "region": "game",
+   "address": "0xDC87",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame56",
+   "region": "game",
+   "address": "0xDCF9",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame57",
+   "region": "game",
+   "address": "0xDD6B",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame58",
+   "region": "game",
+   "address": "0xDDDD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 37,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame59",
+   "region": "game",
+   "address": "0xDE4C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame60",
+   "region": "game",
+   "address": "0xDEBE",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 39,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame61",
+   "region": "game",
+   "address": "0xDF33",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame62",
+   "region": "game",
+   "address": "0xDFA5",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "figures/frame63",
+   "region": "game",
+   "address": "0xE017",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 38,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "things/throne",
+   "region": "game",
+   "address": "0xE42B",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 31,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "things/chest",
+   "region": "game",
+   "address": "0xE469",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 21,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "floor/plain1",
+   "region": "game",
+   "address": "0xE4A8",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/plain2",
+   "region": "game",
+   "address": "0xE4B8",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/plain3",
+   "region": "game",
+   "address": "0xE4CC",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/plain4",
+   "region": "game",
+   "address": "0xE4FC",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/plain5",
+   "region": "game",
+   "address": "0xE510",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs21",
+   "region": "game",
+   "address": "0xE520",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs22",
+   "region": "game",
+   "address": "0xE530",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs23",
+   "region": "game",
+   "address": "0xE544",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs24",
+   "region": "game",
+   "address": "0xE574",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs25",
+   "region": "game",
+   "address": "0xE588",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs11",
+   "region": "game",
+   "address": "0xE598",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs12",
+   "region": "game",
+   "address": "0xE5A8",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs13",
+   "region": "game",
+   "address": "0xE5BC",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs14",
+   "region": "game",
+   "address": "0xE5EC",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs15",
+   "region": "game",
+   "address": "0xE600",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs31",
+   "region": "game",
+   "address": "0xE610",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs32",
+   "region": "game",
+   "address": "0xE620",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs33",
+   "region": "game",
+   "address": "0xE634",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs34",
+   "region": "game",
+   "address": "0xE664",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs35",
+   "region": "game",
+   "address": "0xE678",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs41",
+   "region": "game",
+   "address": "0xE688",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs42",
+   "region": "game",
+   "address": "0xE698",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs43",
+   "region": "game",
+   "address": "0xE6AC",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs44",
+   "region": "game",
+   "address": "0xE6DC",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/stairs45",
+   "region": "game",
+   "address": "0xE6F0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/pit1",
+   "region": "game",
+   "address": "0xFF01",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/pit2",
+   "region": "game",
+   "address": "0xFF11",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/pit3",
+   "region": "game",
+   "address": "0xFF25",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/pit4",
+   "region": "game",
+   "address": "0xFF55",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/pit5",
+   "region": "game",
+   "address": "0xFF69",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/blocked1",
+   "region": "game",
+   "address": "0xFF79",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/blocked2",
+   "region": "game",
+   "address": "0xFF89",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/blocked3",
+   "region": "game",
+   "address": "0xFF9D",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 8,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/blocked4",
+   "region": "game",
+   "address": "0xFFCD",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "floor/blocked5",
+   "region": "game",
+   "address": "0xFFE1",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 4,
+   "sets": [
+    "room"
+   ]
+  },
+  {
+   "id": "frame/screen",
+   "region": "shop",
+   "address": "0xC000",
+   "kind": "screen",
+   "sets": [
+    "common",
+    "room"
+   ]
+  },
+  {
+   "id": "furniture/table1",
+   "region": "shop",
+   "address": "0xED00",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/table1",
+   "region": "shop",
+   "address": "0xFCDC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/table2",
+   "region": "shop",
+   "address": "0xEDF0",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/table2",
+   "region": "shop",
+   "address": "0xFD0C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/rack1",
+   "region": "shop",
+   "address": "0xEEE0",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/rack1",
+   "region": "shop",
+   "address": "0xFD3C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/rack2",
+   "region": "shop",
+   "address": "0xEFD0",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/rack2",
+   "region": "shop",
+   "address": "0xFD6C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/bench1",
+   "region": "shop",
+   "address": "0xFAFC",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/bench1",
+   "region": "shop",
+   "address": "0xFD9C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/bench2",
+   "region": "shop",
+   "address": "0xFA0C",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/bench2",
+   "region": "shop",
+   "address": "0xFDCC",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/bench3",
+   "region": "shop",
+   "address": "0xFBEC",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/bench3",
+   "region": "shop",
+   "address": "0xFDFC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/spellbook",
+   "region": "shop",
+   "address": "0xF0C0",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/spellbook",
+   "region": "shop",
+   "address": "0xFE2C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/tomb",
+   "region": "shop",
+   "address": "0xF1B0",
+   "kind": "bitmap",
+   "width_bytes": 6,
+   "height": 40,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/tomb",
+   "region": "shop",
+   "address": "0xFE5C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/cupboard1",
+   "region": "shop",
+   "address": "0xF2A0",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/cupboard1",
+   "region": "shop",
+   "address": "0xFE8C",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/armoury1",
+   "region": "shop",
+   "address": "0xF840",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 46,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/armoury1",
+   "region": "shop",
+   "address": "0xFEA4",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/bookcase1",
+   "region": "shop",
+   "address": "0xF390",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/bookcase1",
+   "region": "shop",
+   "address": "0xFEBC",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/fireplace1",
+   "region": "shop",
+   "address": "0xF480",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/fireplace1",
+   "region": "shop",
+   "address": "0xFED4",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/bookcase2",
+   "region": "shop",
+   "address": "0xF570",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/bookcase2",
+   "region": "shop",
+   "address": "0xFEEC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 8,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/fireplace2",
+   "region": "shop",
+   "address": "0xF660",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/fireplace2",
+   "region": "shop",
+   "address": "0xFF04",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 8,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/cupboard2",
+   "region": "shop",
+   "address": "0xF750",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 48,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/cupboard2",
+   "region": "shop",
+   "address": "0xFF1C",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "furniture/armoury2",
+   "region": "shop",
+   "address": "0xF926",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 46,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "pieces/armoury2",
+   "region": "shop",
+   "address": "0xFF34",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 24,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/dead",
+   "region": "music",
+   "address": "0xE400",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/goblin",
+   "region": "music",
+   "address": "0xE880",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/shield",
+   "region": "music",
+   "address": "0xED00",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/elf",
+   "region": "music",
+   "address": "0xF180",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/dwarf",
+   "region": "music",
+   "address": "0xF600",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene/barbarian",
+   "region": "music",
+   "address": "0xFA80",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene8/skeleton",
+   "region": "lev8",
+   "address": "0xF382",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene8/fimir",
+   "region": "lev8",
+   "address": "0xF802",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene7/wizard",
+   "region": "pics",
+   "address": "0xC440",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "scene7/warrior",
+   "region": "pics",
+   "address": "0xC8C0",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 64,
+   "sets": [
+    "common"
+   ]
+  }
+ ],
+ "data": []
+}

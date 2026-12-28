@@ -1,0 +1,11 @@
+# The program from NextZXOS, with test/next/drive.lua as PINESY_HARNESS_PROBE.
+# A put line cannot have a name with spaces, so NextBASIC gives the disk its name.
+put $HQ_GAME/build/$HQ_BUILD/HeroQuest.nex /hq/HeroQuest.nex
+put $HQ_DISK /hq/disk.dsk
+autostart .cd "/hq"
+autostart COPY "disk.dsk" TO "Hero Quest.dsk"
+autostart .nexload HeroQuest.nex
+no-network
+mame -nothrottle
+seconds 1800
+timeout 170
