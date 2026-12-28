@@ -6,6 +6,16 @@ A mod for the ZX Spectrum Next of the Spectrum game HeroQuest, by Gremlin Graphi
 
 Up to four heroes, the Barbarian, the Dwarf, the Elf and the Wizard, go into the dungeons of Morcar, one turn after the other. One player can move them all, or each hero has a player.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [HeroQuest Enhancer](https://spun.nextbestnetwork.com/catalogue/uo4nnl). On a Next with SPUN:
+
+```
+.spun get uo4nnl
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/uo4nnl/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/heroquest](https://www.stalepixels.com/dev/spooge/heroquest/).
+
 ## Start it
 
 Open `HeroQuest.nex` in the NextZXOS Browser. The first run downloads the original disk image through the Next's WiFi and saves it beside the NEX. Later runs need no network. You can also put the file there yourself:
